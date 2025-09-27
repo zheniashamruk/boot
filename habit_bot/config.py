@@ -1,0 +1,2 @@
+BOT_TOKEN = "8269286998:AAGtXFU2jZ0A-VcxNe0pb_djyBXmFV8PhSA"
+DB_PATH = "habits.db"
